@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+    margin: 0;
+    padding: 40px 15px;
+    color: #2c3e50;
+}
+
+/* Main Container */
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rbga(0,0,0,0.1);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+h2 {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+h3 {
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 6px;
+    margin-top: 30px;
+}
+
+/* Product Lists */
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    margin-bottom: 10px;
+    padding: 10px 14px;
+    background: #f9fbfc;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rbga(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+}
+
+/* GST Badge Style */
+li::before {
+    content: "🛍️";
+    margin-right: 8px;
+}
+
+/* Summary Box */
+.summary-box {
+    margin-top: 25px;
+    padding: 18px 22px;
+    background: #ffffff;
+    border-left: 6px solid #27ae60;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rbga(0,0,0,0.8);
+}
+
+.summary-box p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.summary-box span {
+    font-weight: bold;
+    color: #27ae60;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    container {
+        padding: 20px;
+    }
+    li {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+.grand-total {
+    margin-top: 18px;
+    align-items: center;
+    padding: 14px 18px;
+    border-top: 2px dashed #27ae60;
+    font-size: 22px;
+    font-weight: bold;
+    color: #1e8449;
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(90deg,#e8f8f5,#ffffff);
+}
+
+.grand-total span {
+    font-size: 24px;
+    color: #145a32;
+}
